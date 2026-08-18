@@ -50,6 +50,6 @@ Plants emit ultrasonic clicks (20-150 kHz) when stressed through xylem cavitatio
 
 ## Created By
 
-**Mohith** | IIT Bombay | 2026
+**swethankreddy** | IIT Bombay | 2026
 
 Chemical Engineering + AI/ML Minor

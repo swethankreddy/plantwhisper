@@ -935,7 +935,7 @@ function About() {
           About <span className="gradient-text">PlantWhisper</span>
         </h2>
         <p className="text-emerald-200/70 text-lg leading-relaxed mb-6">
-          Created by <strong>Mohith</strong> — an undergraduate in Chemical
+          Created by <strong>swethankreddy</strong> — an undergraduate in Chemical
           Engineering with an AI/ML Minor, passionate about bridging biological
           sciences with deep learning.
         </p>

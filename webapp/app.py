@@ -300,7 +300,7 @@ ABOUT_HTML = """
         </div>
     </div>
     <p class="about-footer">
-        Created by <strong>Mohith</strong> · IIT Bombay · 2026 ·&nbsp;
+        Created by <strong>swethankreddy</strong> · IIT Bombay · 2026 ·&nbsp;
         <a href="https://www.cell.com/cell/fulltext/S0092-8674(23)00262-3" target="_blank">
             Based on Khait et al. 2023 (Cell)
         </a>

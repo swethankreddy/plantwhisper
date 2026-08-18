@@ -157,7 +157,7 @@ PlantWhisper/
 ### Option 2: Run the FastAPI Backend
 
 ```bash
-git clone https://github.com/Iammohithhh/plantwhisper.git
+git clone https://github.com/swethankreddy/plantwhisper.git
 cd plantwhisper/api
 
 pip install -r requirements.txt
@@ -303,11 +303,11 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 
 ## Author
 
-**Mohith**
+**swethankreddy**
 B.Tech Chemical Engineering + AI/ML Minor
 Indian Institute of Technology Bombay
 
-[![GitHub](https://img.shields.io/badge/GitHub-Iammohithhh-black)](https://github.com/Iammohithhh)
+[![GitHub](https://img.shields.io/badge/GitHub-swethankreddy-black)](https://github.com/swethankreddy)
 
 ---
 
@@ -316,6 +316,6 @@ Indian Institute of Technology Bombay
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/Iammohithhh/plantwhisper?style=social" alt="Stars"/>
-  <img src="https://img.shields.io/github/forks/Iammohithhh/plantwhisper?style=social" alt="Forks"/>
+  <img src="https://img.shields.io/github/stars/swethankreddy/plantwhisper?style=social" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/swethankreddy/plantwhisper?style=social" alt="Forks"/>
 </p>
