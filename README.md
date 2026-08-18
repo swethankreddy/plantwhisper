@@ -285,11 +285,8 @@ Severely stressed plants (>80%) have collapsed xylem and can no longer emit — 
 
 ---
 
-## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
 
----
 
 ## Acknowledgments
 
@@ -301,21 +298,3 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 
 ---
 
-## Author
-
-**swethankreddy**
-B.Tech Chemical Engineering + AI/ML Minor
-Indian Institute of Technology Bombay
-
-[![GitHub](https://img.shields.io/badge/GitHub-swethankreddy-black)](https://github.com/swethankreddy)
-
----
-
-<p align="center">
-  <strong>If you found this project interesting, please consider giving it a star!</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/stars/swethankreddy/plantwhisper?style=social" alt="Stars"/>
-  <img src="https://img.shields.io/github/forks/swethankreddy/plantwhisper?style=social" alt="Forks"/>
-</p>
